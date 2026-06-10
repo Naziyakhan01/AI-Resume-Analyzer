@@ -1,6 +1,9 @@
 # 🤖 AI Resume Analyzer
 
 An AI-powered Resume Analyzer built using Python, Streamlit, and Google Gemini AI.
+## Live Demo
+
+https://ai-resume-analyzer-uazprsrz3yenszc6gyywiy.streamlit.app/
 
 ## Features
 
